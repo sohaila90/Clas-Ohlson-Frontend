@@ -3,6 +3,8 @@
 This is my frontend school project where I´m creating a simple clone of the Clas Ohlson online store:
 https://www.clasohlson.com/no/
 
+![App preview](./src/assets/ClasPrintScrn.png)
+
 Users can do the following:
 - See the logo, search bar, and navigation at the top
 - Add products to the shopping cart
