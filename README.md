@@ -15,6 +15,9 @@ Users can do the following:
 - Vite (build tool)
 - Tailwind CSS (styling)
 
+## Backend
+The C# API for this project is in a separate repository: [ClasOhlsonCloneApi](https://github.com/sohaila90/ClasOhlsonCloneApi).
+
 ## Installation
 
 Clone the repository:
